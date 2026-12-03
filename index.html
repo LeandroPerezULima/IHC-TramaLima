@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#122b35" />
+<meta name="description" content="Trama Lima: prototipo académico de narración colaborativa y espacial, navegable y sin servidor." />
+<title>Trama Lima — Historias que se recorren</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main-content">Saltar al contenido</a>
+<header class="site-header">
+  <div class="brand"><div class="brand-icon" aria-hidden="true">T</div><div><strong>Trama Lima</strong><small>HISTORIAS QUE SE RECORREN</small></div></div>
+  <nav class="top-nav" aria-label="Navegación principal"><button class="nav-btn" id="nav-explore" data-view="explore">Explorar</button><button class="nav-btn" id="nav-route" data-view="route">Mi recorrido</button><button class="nav-btn" id="nav-create" data-view="create">Crear</button><button class="nav-btn" id="nav-collab" data-view="collab">Mis aportes</button><button class="nav-btn" id="nav-help" data-view="help">Ayuda</button></nav>
+  <div class="utility"><div class="role-control" aria-label="Modo de uso"><button id="role-read" data-role="read" aria-pressed="true">Leer</button><button id="role-write" data-role="write" aria-pressed="false">Crear</button></div><span id="offline-indicator"></span><button class="button secondary small" id="accessibility-button" data-action="accessibility">Aa Accesibilidad</button></div>
+</header>
+<div class="shell"><aside class="sidebar" aria-label="Catálogo de historias"><div class="side-heading"><div class="eyebrow">Descubre Lima</div><h2>Historias en el mapa</h2><p class="smalltext muted">Selecciona una historia para ver sus escenas y recorridos.</p></div><label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Buscar historias</span><input id="story-search" type="search" placeholder="Historia, escena o lugar" autocomplete="off" /></label><div id="filters" class="filter-row" role="group" aria-label="Filtrar historias"></div><div id="story-list" class="sidebar-story-list"></div><div class="side-footer">Contenido de demostración. Puntos y trayectos ilustrativos, no aptos para orientación vial.</div></aside><main class="main" id="main-content" tabindex="-1"><div id="content" class="workspace"></div></main></div>
+<nav class="mobile-nav" aria-label="Navegación móvil"><button data-view="explore"><b aria-hidden="true">⌖</b>Explorar</button><button data-view="route"><b aria-hidden="true">♧</b>Mi ruta</button><button data-view="create"><b aria-hidden="true">＋</b>Crear</button><button data-view="collab"><b aria-hidden="true">▤</b>Aportes</button><button data-view="help"><b aria-hidden="true">?</b>Ayuda</button></nav>
+<div class="drawer-backdrop" id="drawer-backdrop"></div><aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Escena narrativa" aria-hidden="true"><div class="drawer-inner" id="drawer-content"></div></aside>
+<div class="modal-backdrop" id="modal-backdrop"><div class="modal" id="modal-content" role="dialog" aria-modal="true" aria-label="Ventana de interacción"></div></div>
+<div class="toast-wrap" aria-live="polite" aria-atomic="true" id="toast"></div>
+<script src="js/app.js" defer></script>
+</body>
+</html>
